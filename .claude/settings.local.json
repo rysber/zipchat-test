@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma__get_design_context",
+      "WebFetch(domain:www.zipchat.ai)",
+      "WebFetch(domain:web.archive.org)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(find /Users/ryszard/Claude/zipchat-test/src -type f | sort && echo \"---\" && ls /Users/ryszard/Claude/zipchat-test/*.json /Users/ryszard/Claude/zipchat-test/*.ts /Users/ryszard/Claude/zipchat-test/*.js /Users/ryszard/Claude/zipchat-test/index.html 2>/dev/null)",
+      "Bash(git init:*)"
+    ]
+  }
+}
